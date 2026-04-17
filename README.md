@@ -2,6 +2,8 @@
 
 This is the Bachelor Thesis of Stefan Richard Saxer, written in the spring semester of 2024 with the Communication Systems Group at the University of Zurich (UZH). The written Thesis can be found [here](https://github.com/stsaxe/Bachelor-Thesis-Stefan-Richard-Saxer/blob/master/Bachelor%20Thesis%20Stefan%20Richard%20Saxer.pdf) in PDF format. This Thesis was awarded the [KUVS Prize](https://kuvs.de/netsys/2025/program) for the Best Bachelor Thesis 2024 at the NetSys Conference 2025 in Illmenau, Thuringia. 
 
+The follow-up Master Thesis can be found [here](https://github.com/stsaxe/Master-Thesis-Stefan-Richard-Saxer).
+
 The repositories' directories contain the following files:
 - **notebooks**: The Jupyter Notebooks that are covered in the written thesis.
 - **notebooks_final_presentation**: The Jupyter Notebooks for the final presentation on 15th July 2024 (these notebooks are not covered in the written thesis).

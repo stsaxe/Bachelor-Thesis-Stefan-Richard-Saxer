@@ -9,10 +9,10 @@ This repository contains the source code, Jupyter notebooks, figures, trained ar
 
 The thesis investigates whether **Bluetooth Low Energy (BLE) tracking devices** (such as Apple's AirTag) and their operating states can be identified from their transmitted BLE packets in **high-traffic real-world environments**. The project covers the full applied machine-learning workflow: packet capture, packet dissection, data cleaning, labeling, feature extraction, exploratory analysis, supervised classification, model comparison, and inference on real-world BLE traffic.
 
-The written thesis as a PDF can be found here:  
+The **written thesis as a PDF** can be found here:  
 [Bachelor Thesis Stefan Richard Saxer.pdf](./Bachelor%20Thesis%20Stefan%20Richard%20Saxer.pdf)
 
-This thesis was awarded the [KuVS Prize for Best Bachelor Thesis 2024](https://kuvs.de/netsys/2025/program) at NetSys 2025. The follow-up Master thesis repository can be found under the following link. It expands the bachelors thesis approach by incorporating byte-level packet inspection with novel, scalable transformer architectures for traffic classification.   
+This thesis was awarded the [KuVS Prize for Best Bachelor Thesis 2024](https://kuvs.de/netsys/2025/program) at NetSys 2025. The follow-up Master thesis repository can be found under the following link. It expands the Bachelor thesis approach by incorporating byte-level packet inspection with novel, scalable transformer architectures for traffic classification.   
 [Master-Thesis-Stefan-Richard-Saxer](https://github.com/stsaxe/Master-Thesis-Stefan-Richard-Saxer)
 
 ## Repository map

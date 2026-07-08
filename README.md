@@ -5,7 +5,7 @@
 ![Dataset](https://img.shields.io/badge/Dataset-Kaggle-blue)
 ![Thesis](https://img.shields.io/badge/UZH-Bachelor%20Thesis-lightgrey)
 
-This repository contains the source code, notebooks, figures, trained artifacts, and dataset links for my Bachelor thesis at the **Communication Systems Group, Department of Informatics, University of Zurich**.
+This repository contains the source code, Jupyter notebooks, figures, trained artifacts, and dataset links for my Bachelor thesis at the **Communication Systems Group, Department of Informatics, University of Zurich**.
 
 The thesis investigates whether **Bluetooth Low Energy (BLE) tracking devices** (such as Apple's AirTag) and their operating states can be identified from their transmitted BLE packets in **high-traffic real-world environments**. The project covers the full applied machine-learning workflow: packet capture, packet dissection, data cleaning, labeling, feature extraction, exploratory analysis, supervised classification, model comparison, and inference on real-world BLE traffic.
 
